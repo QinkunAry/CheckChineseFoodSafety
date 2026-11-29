@@ -1,16 +1,16 @@
 {
-  "baseline_count": 411,
+  "baseline_count": 415,
   "blocking_errors": [],
   "china_source_record_count": 638,
-  "count_change_percent": 0.97,
+  "count_change_percent": 0.0,
   "data_url": "https://data.fda.gov.tw/data/opendata/export/52/json",
   "dataset_url": "https://data.gov.tw/dataset/6133",
   "duplicate_id_count": 0,
   "duplicate_id_samples": [],
   "event_date_max": "2026-11-17",
   "event_date_min": "2023-01-03",
-  "excluded_record_count": 2257,
-  "generated_at": "2026-11-22T15:27:49.003458+00:00",
+  "excluded_record_count": 2265,
+  "generated_at": "2026-11-29T16:21:27.855854+00:00",
   "hazard_tags": {
     "chemical": 415
   },
@@ -40,7 +40,7 @@
   "schema_error_count": 0,
   "schema_error_samples": [],
   "source_id": "tw_tfda",
-  "source_record_count": 2672,
+  "source_record_count": 2680,
   "status": "passed",
   "unclassified_hazard_count": 0,
   "unique_id_count": 415
