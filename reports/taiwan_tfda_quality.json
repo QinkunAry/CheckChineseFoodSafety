@@ -9,8 +9,8 @@
   "duplicate_id_samples": [],
   "event_date_max": "2026-11-17",
   "event_date_min": "2023-01-03",
-  "excluded_record_count": 2265,
-  "generated_at": "2026-11-29T16:21:27.855854+00:00",
+  "excluded_record_count": 2273,
+  "generated_at": "2026-12-06T16:27:17.176318+00:00",
   "hazard_tags": {
     "chemical": 415
   },
@@ -40,7 +40,7 @@
   "schema_error_count": 0,
   "schema_error_samples": [],
   "source_id": "tw_tfda",
-  "source_record_count": 2680,
+  "source_record_count": 2688,
   "status": "passed",
   "unclassified_hazard_count": 0,
   "unique_id_count": 415
